@@ -1,0 +1,9 @@
+.idea/
+target/
+*.iml
+*.ipr
+*.iws
+out/
+/build/   # Gradle build output
+*.log
+*.tmp
